@@ -51,3 +51,4 @@ Making of a webpage in some steps. <br />
 <br />
 ![](https://github.com/RaZaZeLwithstyle/Internet-Programming/blob/master/Assignment%231/Documentation/picture%20without%20css.PNG)
 <br />
+![](https://github.com/RaZaZeLwithstyle/Internet-Programming/blob/master/Assignment%231/Documentation/example%20of%20css%20of%20a%20picture.PNG)
