@@ -10,7 +10,7 @@ The decision to present my hometown in this way was made upon realizing that the
 Hypertext Markup Language (HTML) is the standard markup language for documents designed to be displayed in a web browser. It can work well with technologies such as Cascading Style Sheets (CSS) and scripting languages such as JavaScript.
 HTML and CSS are two of the core technologies for building Web pages. HTML provides the structure of the page, CSS the (visual and aural) layout, for a variety of devices.
 Both HTML and CSS were used to accomplish this project.
-List and description of tags used:<br />
+List of the tags used for this project:<br />
 `<!DOCTYPE HTML>`	tag is the very first thing you put on, and it is the doctype declaration of the document.<br />
 `<html>`	All this is doing is saying that this is the start of a HTML document. <br />
 `</html>` Ending the document<br />
@@ -37,6 +37,7 @@ List and description of tags used:<br />
 `<img>` is a self-closing tag is used to embed an image in an HTML page.<br />
 `<footer>` tag defines a footer for a document or section.<br />
 `</footer>` closing footer tag<br />
+(tag descriptions taken from w3schools.com)
 ## Methodology
 **Tools used** - HTML, CSS and Atom(IDE)<br />
 **System and Environmental requirements** - There are no minimum requirements, but in order to test the webpage, You will need an access to Internet via browser of Your choice.<br />
