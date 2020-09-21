@@ -53,3 +53,12 @@ Making of a webpage in some steps. <br />
 <br />
 ![](https://github.com/RaZaZeLwithstyle/Internet-Programming/blob/master/Assignment%231/Documentation/example%20of%20css%20of%20a%20picture.PNG)
 <br />
+https://github.com/RaZaZeLwithstyle/Internet-Programming/blob/master/Assignment%231/Documentation/after%20applying%20css.PNG
+## Conclusion
+In this project, a simple webpage has been developed by using HTML and CSS in Atom open source text editor. All in order to represent and bring city of Loznica to my classmates and professor.
+## Future work
+This webpage has a nice potential even now, and the subjects allows it to develop even further. With some work on its development it can serve as a legit tourist information site.
+## References 
+1) “Main Page.” Wikipedia, Wikimedia Foundation, 23 July 2020, www.wikipedia.org/. <br />
+2) “HTML.” W3Schools Online Web Tutorials, www.w3schools.com/. <br />
+3) Grad Loznica, www.loznica.rs/. 
