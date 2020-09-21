@@ -43,11 +43,11 @@ List and description of tags used:<br />
 **Data used** - Data used for this project is the basic information(history, culture, events) about city of Loznica, collected online and summed up in one webpage.
 ## Results
 Making of a webpage in some steps. <br />
-https://github.com/RaZaZeLwithstyle/Internet-Programming/blob/master/Assignment%231/Documentation/1st%20screenshot%20of%20code.PNG
+![](https://github.com/RaZaZeLwithstyle/Internet-Programming/blob/master/Assignment%231/Documentation/1st%20screenshot%20of%20code.PNG)
 <br />
-https://github.com/RaZaZeLwithstyle/Internet-Programming/blob/master/Assignment%231/Documentation/1st%20screenshot%20without%20css.PNG
+![](https://github.com/RaZaZeLwithstyle/Internet-Programming/blob/master/Assignment%231/Documentation/1st%20screenshot%20without%20css.PNG)
 <br />
-https://github.com/RaZaZeLwithstyle/Internet-Programming/blob/master/Assignment%231/Documentation/code%20for%20images.PNG
+![](https://github.com/RaZaZeLwithstyle/Internet-Programming/blob/master/Assignment%231/Documentation/code%20for%20images.PNG)
 <br />
-https://github.com/RaZaZeLwithstyle/Internet-Programming/blob/master/Assignment%231/Documentation/picture%20without%20css.PNG
+![](https://github.com/RaZaZeLwithstyle/Internet-Programming/blob/master/Assignment%231/Documentation/picture%20without%20css.PNG)
 <br />
