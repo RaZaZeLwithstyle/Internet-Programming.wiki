@@ -45,3 +45,5 @@ List and description of tags used:<br />
 Making of a webpage.
 Step 1
 https://github.com/RaZaZeLwithstyle/Internet-Programming/blob/master/Assignment%231/Documentation/1st%20screenshot%20of%20code.PNG
+<br />
+https://github.com/RaZaZeLwithstyle/Internet-Programming/blob/master/Assignment%231/Documentation/1st%20screenshot%20without%20css.PNG
