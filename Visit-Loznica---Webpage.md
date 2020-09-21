@@ -48,3 +48,6 @@ https://github.com/RaZaZeLwithstyle/Internet-Programming/blob/master/Assignment%
 https://github.com/RaZaZeLwithstyle/Internet-Programming/blob/master/Assignment%231/Documentation/1st%20screenshot%20without%20css.PNG
 <br />
 https://github.com/RaZaZeLwithstyle/Internet-Programming/blob/master/Assignment%231/Documentation/code%20for%20images.PNG
+<br />
+https://github.com/RaZaZeLwithstyle/Internet-Programming/blob/master/Assignment%231/Documentation/picture%20without%20css.PNG
+<br />
